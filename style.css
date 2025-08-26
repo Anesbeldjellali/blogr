@@ -1,0 +1,136 @@
+*{box-sizing: border-box;}
+body{margin: 0;  padding: 0;  overflow-x: hidden;font-family: system-ui;}
+header{
+    background: linear-gradient(to right,hsl(13, 100%, 72%),hsl(356, 100%, 66%)); 
+    text-align: center; color: hsl(0, 100%, 100%); position: relative;
+    border-radius: 0 0 0 100px; padding-top: 20px;
+}
+.header,.nav,#pre-ul,.content,.mob,.laptop{
+    display: flex; justify-content: space-around; 
+    align-items: center;
+}  
+li{list-style: none;}  
+#pre-ul > li:hover > .sec-ul{display: block;}
+#pre-ul > li:hover > a img{transition: all .3s ease; rotate: 180deg; margin-left: 5px;}
+.sec-ul{
+    text-align: start; padding: 0; display: none; top: 60px;
+    background: hsl(0, 100%, 100%); position: absolute;
+    box-shadow: 0 0 14px rgba(0, 0, 0, 0.5); border-radius: 4px;
+}
+.sec-ul a{
+    color: hsl(207, 13%, 34%); padding: 10px; 
+    font-size: 14px; font-weight: normal;
+}
+.sec-ul a:hover{color: hsl(240, 10%, 16%);}
+.sec-ul li{padding: 6px 30px 6px 10px;}
+a{
+    padding: 0 10px; text-decoration: none; 
+    color: hsl(0, 100%, 100%); font-weight: 500;
+}
+li a img{margin-left: 5px;}
+.main{
+    background-image: url(bg-pattern-intro-desktop.svg);
+    background-size: cover; background-position: right;
+    background-repeat: no-repeat; padding: 100px 20px;
+}
+.main h1{font-size: 50px; margin: 0;}
+.main button{margin: 20px 5px;}
+.main .btn-one{border: 1px solid hsl(0, 100%, 100%); transition: all .3s ease;}
+.main .btn-one:hover{background: hsl(0, 100%, 100%); color: hsl(356, 100%, 66%);}
+button{
+    padding: 10px 20px; border-radius: 20px; font-weight: 600;
+    border: none; color: hsl(0, 100%, 100%); cursor: pointer;
+}
+.btn-one{background: transparent;}
+.btns .btn-one:hover,.foot-li a:hover{text-decoration: underline;}
+.btn-two{
+    background: hsl(0, 100%, 100%); box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.3);
+    color: hsl(356, 100%, 66%); transition: all .3s ease;
+}
+.btn-two:hover{background: hsl(356, 100%, 66%); color: hsl(0, 100%, 100%);}
+main h1{text-align: center; color: hsl(208, 49%, 24%); padding-top: 70px;}
+.desc{padding-left: 8%;}
+.desc h3{color: hsl(208, 49%, 24%); margin: 0; font-size: 22px;}
+.desc p{color: hsl(207, 13%, 34%); margin-bottom: 50px;}
+.empty{margin-top: -100px; width: 53%;}
+.empty img{margin-left: 110px; width: 732px;}
+.mob{
+    background: linear-gradient(to right,hsl(237, 17%, 21%),hsl(237, 23%, 31%));
+    height: 350px; border-radius: 0 100px 0 100px; color: hsl(0, 100%, 100%);
+    margin: 50px 0;
+}
+.mob img{
+    width: 40%; position: relative; top: 0; left: 0;
+}
+.mob div{padding: 0 150px;}
+.mob h1{
+    padding: 0; text-align: start; color: hsl(0, 100%, 100%);
+}
+.laptop{margin: 50px 0;}
+.laptop .empty{margin: 0; margin-left: -120px;}
+.laptop .empty img{
+    margin: 0; height: 700px; width: 900px; margin-left: -140px;
+}
+.laptop .desc{padding: 0 100px;}
+#close,#menu,#dark{display: none; cursor: pointer;}
+footer{
+    display: flex; justify-content: space-evenly; border-radius: 0 100px 0 0;
+    background: hsl(240, 10%, 16%); padding: 40px 0;
+}
+footer div{display: flex;}
+footer img{height: 40px;}
+footer ul{margin-right: 80px; padding: 0;}
+.foot-li{margin: 20px 0;}
+.foot-li li{padding: 10px 0; }
+.foot-li li a{font-weight: 200; font-size: 15px;}
+
+@media( max-width:992px ){
+    .header{
+        justify-content: space-between;  padding: 0 20px;
+        text-align: center;
+    }
+    .main{background: url(bg-pattern-intro-mobile.svg) center left no-repeat;}
+    #pre-ul{
+        display: none; margin-top: 20px; position: absolute;
+        right: 40px; top:60px; background: #fff;
+        width: 80%; padding: 20px 0 100px 0;
+        box-shadow: #525252 0 0 8px;
+    }
+    #pre-ul li{padding: 10px 0;}
+    #pre-ul a{color: #000; padding: 0 10px;}
+    #light,.btns{display: none;}
+    #dark{display: inline-block;}
+    #menu{display: inline-block; padding-right: 20px;}
+    #close{padding-right: 20px;}
+    .sec-ul{
+        text-align: center;
+        justify-self: center; margin-top: 20px;
+    }
+    #product , #company , #connect{position: sticky; width: 50%;}
+    #product li,
+    #company li,
+    #connect li{padding: 5px 0;}
+    .main h1 {font-size: 30px;}
+    .main p{font-size: 18px;}
+    .content{flex-direction: column-reverse;  margin: 50px; padding: 0;}
+    .desc{padding: 0; margin-bottom: 40px;}
+    .empty{margin: 0;}
+    .empty, .empty img{margin: 0; width: 110%;}   
+    .mob{height: 550px; text-align: center; position: relative;}
+    .mob img{
+        top: -100px; width: 350px; position: absolute;
+        margin-bottom: 300px; place-self: anchor-center;
+    }
+    .mob div{padding: 150px 20px 0 20px;}
+    .mob h1{font-weight: 500; text-align: center;}
+    .laptop{flex-direction: column; text-align: center;}
+    .laptop .empty img{width: 90%; margin: 0; height: auto;}
+    .laptop .empty{margin: 0;}
+    .laptop .desc{padding: 20px;}
+    footer,footer div{display: block; text-align: center; margin: 0;}
+    footer img{margin: 60px 0;}
+    footer ul{margin: 0;}
+}
+
+
+
